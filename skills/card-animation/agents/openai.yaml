@@ -1,0 +1,4 @@
+interface:
+  display_name: "Card Animation"
+  short_description: "Render ranked 3D cards as MP4 and GIF"
+  default_prompt: "Use $card-animation to turn these items into a ranked 3D card animation."

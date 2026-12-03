@@ -1,0 +1,12 @@
+{
+  "title": "Top Trail Picks",
+  "subtitle": "Fictional example",
+  "cards": [
+    {"name": "Fern Loop", "label": "Woodland Walk", "line": "An easy loop through groves", "tag": "EASY / LOOP", "highlight": "3 KM", "detail": "LOWLAND"},
+    {"name": "Pine Ridge", "label": "Ridgeline Hike", "line": "An open ridge with long views", "tag": "MODERATE", "highlight": "6 KM", "detail": "UPLAND"},
+    {"name": "Glass Lake", "label": "Lakeside Walk", "line": "A gentle path along the shore", "tag": "EASY", "highlight": "4 KM", "detail": "LAKESHORE"},
+    {"name": "Juniper Pass", "label": "Pass Crossing", "line": "A rocky climb to the saddle", "tag": "STEEP", "highlight": "8 KM", "detail": "HIGHLANDS"},
+    {"name": "Moss Creek", "label": "Creekside Loop", "line": "Short bridges and quiet pools", "tag": "EASY / LOOP", "highlight": "2 KM", "detail": "VALLEY"},
+    {"name": "Cloud Bluff", "label": "Scenic Overlook", "line": "A short climb to the lookout", "tag": "MODERATE", "highlight": "5 KM", "detail": "FOOTHILLS"}
+  ]
+}
